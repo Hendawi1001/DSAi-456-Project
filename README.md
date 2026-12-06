@@ -42,31 +42,31 @@ End-to-end Automatic Speech Recognition (ASR) pipeline for Egyptian Arabic unive
 
 ## Reproducible Experiment Pipeline
 
-1. **Dataset Audit & Splits (`Student 1`)**
+1. **Dataset Audit & Splits (`reem`)**
    Audits `ismaeeelxd/Egyptian-Arabic-Lectures`, verifies audio durations/SNR/subjects, builds a deterministic source-aware train/validation split from `train` (preserving `test` untouched), and creates `outputs/data/test_technical_terms.json`.
    ```powershell
    python -m src.data_audit
    ```
 
-2. **Baseline Evaluation (`Student 2`)**
+2. **Baseline Evaluation (`tasneem`)**
    Runs unmodified `openai/whisper-small` directly via `model.generate` (fixing the notebook pilot's `chunk_length_s` pipeline warning) on the held-out `test` split.
    ```powershell
    python -m src.baseline_eval
    ```
 
-3. **Fine-Tuning (`Student 2`)**
+3. **Fine-Tuning (`Abdalrahman`)**
    Fine-tunes `openai/whisper-small` using LoRA/PEFT (`fp16` + gradient checkpointing, fitting in 4 GB VRAM on RTX 3050 or Colab T4). Pass `--no-lora` for full fine-tuning on larger GPUs.
    ```powershell
    python -m src.train_whisper
    ```
 
-4. **Quantitative Evaluation, Error Analysis & Plots (`Student 3`)**
+4. **Quantitative Evaluation, Error Analysis & Plots (`Abdalrahman`)**
    Computes WER (`(S+D+I)/N * 100%`), CER, English technical-term recall, inference time, relative WER reduction (vs. the 5% proposal target), subgroup analysis, and comparison figures in `outputs/figures/`.
    ```powershell
    python -m src.evaluate --run-finetuned
    ```
 
-5. **Interactive Demo (`Student 3`)**
+5. **Interactive Demo (`tasneem&reem`)**
    Launches the Gradio web app to transcribe lecture audio (including long lectures), compare Baseline vs. Fine-Tuned outputs, extract English technical terms, and search keywords in the transcript.
    ```powershell
    python app.py
