@@ -1,0 +1,20 @@
+services:
+  egyptian-lecture-asr:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: dsai456-egyptian-lecture-asr:latest
+    container_name: dsai456-asr-demo
+    ports:
+      - "7860:7860"
+    environment:
+      - GRADIO_SERVER_NAME=0.0.0.0
+      - GRADIO_SERVER_PORT=7860
+    # Uncomment below if running with NVIDIA GPU (nvidia-container-toolkit installed):
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]

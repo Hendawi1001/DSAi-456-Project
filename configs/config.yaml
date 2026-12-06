@@ -1,0 +1,58 @@
+# DSAI 456 Project Configuration
+# Improving Automatic Transcription of Egyptian Arabic University Lectures
+
+project:
+  name: "Egyptian Arabic Lecture ASR"
+  seed: 42
+  output_dir: "outputs"
+
+dataset:
+  id: "ismaeeelxd/Egyptian-Arabic-Lectures"
+  transcript_field: "transcription"
+  audio_field: "audio"
+  sampling_rate: 16000
+  val_ratio: 0.111  # ~10% of total dataset (taken from train split, leaving test untouched)
+  group_by_subject: true
+  max_duration_sec: 30.0
+  min_duration_sec: 0.5
+
+model:
+  baseline_id: "openai/whisper-small"
+  language: "arabic"
+  task: "transcribe"
+  max_new_tokens: 225
+  num_beams: 1
+
+training:
+  # Default LoRA/PEFT settings tuned for 4GB VRAM (RTX 3050) and Colab T4
+  use_lora: true
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_target_modules: ["q_proj", "v_proj", "k_proj", "out_proj", "fc1", "fc2"]
+  output_model_dir: "outputs/models/whisper-small-egyptian-lectures"
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 8
+  learning_rate: 5.0e-4
+  warmup_steps: 50
+  num_train_epochs: 3
+  max_steps: -1
+  fp16: true
+  gradient_checkpointing: true
+  eval_steps: 209
+  save_steps: 209
+  logging_steps: 25
+  save_total_limit: 2
+
+evaluation:
+  target_relative_wer_reduction_pct: 5.0
+  results_dir: "outputs/eval"
+  figures_dir: "outputs/figures"
+  tech_terms_path: "outputs/data/test_technical_terms.json"
+
+demo:
+  server_name: "127.0.0.1"
+  server_port: 7860
+  chunk_length_sec: 28.0
+  chunk_overlap_sec: 2.0

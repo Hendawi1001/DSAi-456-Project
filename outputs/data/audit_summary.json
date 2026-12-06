@@ -1,0 +1,183 @@
+{
+  "dataset_id": "ismaeeelxd/Egyptian-Arabic-Lectures",
+  "split_metadata": {
+    "dataset_id": "ismaeeelxd/Egyptian-Arabic-Lectures",
+    "seed": 42,
+    "split_method": "balanced_group_split_by_subject_id",
+    "num_full_train": 3770,
+    "num_train": 3349,
+    "num_val": 421,
+    "num_test": 305,
+    "train_subjects": [
+      "artificial_intelligence",
+      "computer_graphics",
+      "dsp",
+      "electronics",
+      "iot",
+      "logic_circuits",
+      "os",
+      "physics",
+      "probability",
+      "system_analysis"
+    ],
+    "val_subjects": [
+      "database",
+      "nlp"
+    ],
+    "test_subjects": [
+      "image_processing",
+      "logic_programming",
+      "probability",
+      "theory_of_computation"
+    ],
+    "train_val_subject_overlap": [],
+    "train_test_subject_overlap": [
+      "probability"
+    ],
+    "val_test_subject_overlap": []
+  },
+  "splits": [
+    {
+      "split": "train",
+      "num_examples": 3349,
+      "total_hours": 27.82,
+      "duration_min_sec": 3.14,
+      "duration_median_sec": 30.0,
+      "duration_max_sec": 30.0,
+      "over_30s_count": 0,
+      "empty_transcripts": 0,
+      "snr_mean_db": 39.17,
+      "snr_median_db": 31.37,
+      "speech_ratio_mean": 0.629,
+      "unique_subjects": 10,
+      "gender_counts": {
+        "1": 2440,
+        "0": 909
+      }
+    },
+    {
+      "split": "validation",
+      "num_examples": 421,
+      "total_hours": 3.5,
+      "duration_min_sec": 0.27,
+      "duration_median_sec": 30.0,
+      "duration_max_sec": 30.0,
+      "over_30s_count": 0,
+      "empty_transcripts": 0,
+      "snr_mean_db": 35.52,
+      "snr_median_db": 34.06,
+      "speech_ratio_mean": 0.692,
+      "unique_subjects": 2,
+      "gender_counts": {
+        "1": 224,
+        "0": 197
+      }
+    },
+    {
+      "split": "test",
+      "num_examples": 305,
+      "total_hours": 2.53,
+      "duration_min_sec": 4.07,
+      "duration_median_sec": 30.0,
+      "duration_max_sec": 30.0,
+      "over_30s_count": 0,
+      "empty_transcripts": 0,
+      "snr_mean_db": 24.89,
+      "snr_median_db": 22.09,
+      "speech_ratio_mean": 0.802,
+      "unique_subjects": 4,
+      "gender_counts": {
+        "0": 275,
+        "1": 30
+      }
+    }
+  ],
+  "test_technical_terms_summary": {
+    "utterances_with_english_terms": 301,
+    "pct_utterances_with_english_terms": 98.69,
+    "total_occurrences": 3823,
+    "unique_terms": 552,
+    "top_20_terms": [
+      [
+        "power",
+        169
+      ],
+      [
+        "result",
+        96
+      ],
+      [
+        "function",
+        77
+      ],
+      [
+        "problem",
+        62
+      ],
+      [
+        "accumulator",
+        61
+      ],
+      [
+        "condition",
+        56
+      ],
+      [
+        "state",
+        56
+      ],
+      [
+        "output",
+        52
+      ],
+      [
+        "read",
+        49
+      ],
+      [
+        "variable",
+        47
+      ],
+      [
+        "final",
+        45
+      ],
+      [
+        "naught",
+        44
+      ],
+      [
+        "times",
+        42
+      ],
+      [
+        "recursion",
+        38
+      ],
+      [
+        "repeat",
+        37
+      ],
+      [
+        "stopping",
+        37
+      ],
+      [
+        "tail",
+        37
+      ],
+      [
+        "program",
+        36
+      ],
+      [
+        "zero",
+        34
+      ],
+      [
+        "stop",
+        34
+      ]
+    ]
+  }
+}

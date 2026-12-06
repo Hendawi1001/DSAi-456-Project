@@ -1,0 +1,10 @@
+{
+  "model": "openai/whisper-small",
+  "split": "test",
+  "device": "cuda",
+  "num_samples": 305,
+  "total_audio_sec": 9110.07,
+  "inference_time_sec": 108.18,
+  "avg_sec_per_sample": 0.3547,
+  "real_time_factor": 0.0119
+}

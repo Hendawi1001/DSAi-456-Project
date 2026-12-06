@@ -1,0 +1,15 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Intermediate training checkpoints (final LoRA adapter in outputs/models/*/ is kept)
+outputs/models/*/checkpoints/
+
+# Logs & temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

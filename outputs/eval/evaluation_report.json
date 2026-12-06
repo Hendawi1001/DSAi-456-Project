@@ -1,0 +1,648 @@
+{
+  "baseline": {
+    "num_samples": 305,
+    "standard_normalized": {
+      "wer_pct": 105.06,
+      "cer_pct": 89.34,
+      "S": 7740,
+      "D": 13700,
+      "I": 1764,
+      "H": 646,
+      "N": 22086
+    },
+    "light_normalized": {
+      "wer_pct": 105.42,
+      "cer_pct": 90.01,
+      "S": 7832,
+      "D": 13694,
+      "I": 1758,
+      "H": 560,
+      "N": 22086
+    },
+    "technical_terms": {
+      "total_ref_terms": 3823,
+      "total_matched_terms": 6,
+      "total_hyp_english_tokens": 6,
+      "utterances_with_terms": 301,
+      "tech_term_recall_pct": 0.16,
+      "tech_term_macro_accuracy_pct": 0.13,
+      "top_missed_terms": [
+        [
+          "power",
+          167
+        ],
+        [
+          "result",
+          96
+        ],
+        [
+          "function",
+          77
+        ],
+        [
+          "accumulator",
+          61
+        ],
+        [
+          "problem",
+          58
+        ],
+        [
+          "condition",
+          56
+        ],
+        [
+          "state",
+          56
+        ],
+        [
+          "output",
+          52
+        ],
+        [
+          "read",
+          49
+        ],
+        [
+          "variable",
+          47
+        ],
+        [
+          "final",
+          45
+        ],
+        [
+          "naught",
+          44
+        ],
+        [
+          "times",
+          42
+        ],
+        [
+          "recursion",
+          38
+        ],
+        [
+          "repeat",
+          37
+        ],
+        [
+          "stopping",
+          37
+        ],
+        [
+          "tail",
+          37
+        ],
+        [
+          "program",
+          36
+        ],
+        [
+          "zero",
+          34
+        ],
+        [
+          "stop",
+          34
+        ]
+      ],
+      "top_matched_terms": [
+        [
+          "problem",
+          4
+        ],
+        [
+          "power",
+          2
+        ]
+      ],
+      "top_reference_terms": [
+        [
+          "power",
+          169
+        ],
+        [
+          "result",
+          96
+        ],
+        [
+          "function",
+          77
+        ],
+        [
+          "problem",
+          62
+        ],
+        [
+          "accumulator",
+          61
+        ],
+        [
+          "condition",
+          56
+        ],
+        [
+          "state",
+          56
+        ],
+        [
+          "output",
+          52
+        ],
+        [
+          "read",
+          49
+        ],
+        [
+          "variable",
+          47
+        ],
+        [
+          "final",
+          45
+        ],
+        [
+          "naught",
+          44
+        ],
+        [
+          "times",
+          42
+        ],
+        [
+          "recursion",
+          38
+        ],
+        [
+          "repeat",
+          37
+        ],
+        [
+          "stopping",
+          37
+        ],
+        [
+          "tail",
+          37
+        ],
+        [
+          "program",
+          36
+        ],
+        [
+          "zero",
+          34
+        ],
+        [
+          "stop",
+          34
+        ]
+      ]
+    },
+    "timing": {
+      "model": "openai/whisper-small",
+      "split": "test",
+      "device": "cuda",
+      "num_samples": 305,
+      "total_audio_sec": 9110.07,
+      "inference_time_sec": 108.18,
+      "avg_sec_per_sample": 0.3547,
+      "real_time_factor": 0.0119
+    }
+  },
+  "finetuned": {
+    "num_samples": 305,
+    "standard_normalized": {
+      "wer_pct": 55.96,
+      "cer_pct": 33.87,
+      "S": 8725,
+      "D": 1632,
+      "I": 2003,
+      "H": 11729,
+      "N": 22086
+    },
+    "light_normalized": {
+      "wer_pct": 57.97,
+      "cer_pct": 34.79,
+      "S": 9204,
+      "D": 1614,
+      "I": 1985,
+      "H": 11268,
+      "N": 22086
+    },
+    "technical_terms": {
+      "total_ref_terms": 3823,
+      "total_matched_terms": 2187,
+      "total_hyp_english_tokens": 3449,
+      "utterances_with_terms": 301,
+      "tech_term_recall_pct": 57.21,
+      "tech_term_macro_accuracy_pct": 56.0,
+      "top_missed_terms": [
+        [
+          "result",
+          66
+        ],
+        [
+          "read",
+          34
+        ],
+        [
+          "accumulator",
+          33
+        ],
+        [
+          "naught",
+          32
+        ],
+        [
+          "state",
+          29
+        ],
+        [
+          "power",
+          24
+        ],
+        [
+          "zero",
+          24
+        ],
+        [
+          "stop",
+          23
+        ],
+        [
+          "subset",
+          22
+        ],
+        [
+          "histogram",
+          18
+        ],
+        [
+          "nfa",
+          18
+        ],
+        [
+          "output",
+          17
+        ],
+        [
+          "program",
+          17
+        ],
+        [
+          "prolog",
+          17
+        ],
+        [
+          "loop",
+          17
+        ],
+        [
+          "dfa",
+          17
+        ],
+        [
+          "brightness",
+          16
+        ],
+        [
+          "contrast",
+          16
+        ],
+        [
+          "log",
+          16
+        ],
+        [
+          "node",
+          16
+        ]
+      ],
+      "top_matched_terms": [
+        [
+          "power",
+          145
+        ],
+        [
+          "function",
+          66
+        ],
+        [
+          "problem",
+          56
+        ],
+        [
+          "condition",
+          54
+        ],
+        [
+          "times",
+          39
+        ],
+        [
+          "variable",
+          38
+        ],
+        [
+          "final",
+          36
+        ],
+        [
+          "output",
+          35
+        ],
+        [
+          "tail",
+          32
+        ],
+        [
+          "repeat",
+          31
+        ],
+        [
+          "result",
+          30
+        ],
+        [
+          "recursion",
+          30
+        ],
+        [
+          "range",
+          28
+        ],
+        [
+          "accumulator",
+          28
+        ],
+        [
+          "sample",
+          28
+        ],
+        [
+          "state",
+          27
+        ],
+        [
+          "head",
+          27
+        ],
+        [
+          "choice",
+          26
+        ],
+        [
+          "probability",
+          25
+        ],
+        [
+          "value",
+          24
+        ]
+      ],
+      "top_reference_terms": [
+        [
+          "power",
+          169
+        ],
+        [
+          "result",
+          96
+        ],
+        [
+          "function",
+          77
+        ],
+        [
+          "problem",
+          62
+        ],
+        [
+          "accumulator",
+          61
+        ],
+        [
+          "condition",
+          56
+        ],
+        [
+          "state",
+          56
+        ],
+        [
+          "output",
+          52
+        ],
+        [
+          "read",
+          49
+        ],
+        [
+          "variable",
+          47
+        ],
+        [
+          "final",
+          45
+        ],
+        [
+          "naught",
+          44
+        ],
+        [
+          "times",
+          42
+        ],
+        [
+          "recursion",
+          38
+        ],
+        [
+          "repeat",
+          37
+        ],
+        [
+          "stopping",
+          37
+        ],
+        [
+          "tail",
+          37
+        ],
+        [
+          "program",
+          36
+        ],
+        [
+          "zero",
+          34
+        ],
+        [
+          "stop",
+          34
+        ]
+      ]
+    },
+    "timing": {
+      "model": "C:\\Users\\VICTUS\\Downloads\\dsai 456 Project\\outputs\\models\\whisper-small-egyptian-lectures",
+      "split": "test",
+      "device": "cuda",
+      "num_samples": 305,
+      "total_audio_sec": 9110.07,
+      "inference_time_sec": 92.84,
+      "avg_sec_per_sample": 0.3044,
+      "real_time_factor": 0.0102
+    }
+  },
+  "comparison": {
+    "target_relative_wer_reduction_pct": 5.0,
+    "absolute_wer_reduction_pct": 49.1,
+    "relative_wer_reduction_pct": 46.74,
+    "meets_5pct_target": true,
+    "absolute_cer_reduction_pct": 55.47,
+    "tech_term_recall_gain_pct": 57.05
+  },
+  "subgroup_baseline_by_gender": [
+    {
+      "group": "0",
+      "count": 275,
+      "wer_pct": 103.11,
+      "cer_pct": 89.73,
+      "S": 6848,
+      "D": 13012,
+      "I": 1095,
+      "H": 462,
+      "N": 20322
+    },
+    {
+      "group": "1",
+      "count": 30,
+      "wer_pct": 127.49,
+      "cer_pct": 84.7,
+      "S": 892,
+      "D": 688,
+      "I": 669,
+      "H": 184,
+      "N": 1764
+    }
+  ],
+  "subgroup_finetuned_by_gender": [
+    {
+      "group": "0",
+      "count": 275,
+      "wer_pct": 58.15,
+      "cer_pct": 35.31,
+      "S": 8398,
+      "D": 1567,
+      "I": 1853,
+      "H": 10357,
+      "N": 20322
+    },
+    {
+      "group": "1",
+      "count": 30,
+      "wer_pct": 30.73,
+      "cer_pct": 16.93,
+      "S": 327,
+      "D": 65,
+      "I": 150,
+      "H": 1372,
+      "N": 1764
+    }
+  ],
+  "subgroup_baseline_by_subject": [
+    {
+      "group": "image_processing",
+      "count": 87,
+      "wer_pct": 105.89,
+      "cer_pct": 93.73,
+      "S": 1621,
+      "D": 3165,
+      "I": 355,
+      "H": 69,
+      "N": 4855
+    },
+    {
+      "group": "logic_programming",
+      "count": 130,
+      "wer_pct": 100.93,
+      "cer_pct": 86.25,
+      "S": 3839,
+      "D": 6647,
+      "I": 434,
+      "H": 333,
+      "N": 10819
+    },
+    {
+      "group": "probability",
+      "count": 30,
+      "wer_pct": 127.49,
+      "cer_pct": 84.7,
+      "S": 892,
+      "D": 688,
+      "I": 669,
+      "H": 184,
+      "N": 1764
+    },
+    {
+      "group": "theory_of_computation",
+      "count": 58,
+      "wer_pct": 105.29,
+      "cer_pct": 93.64,
+      "S": 1388,
+      "D": 3200,
+      "I": 306,
+      "H": 60,
+      "N": 4648
+    }
+  ],
+  "subgroup_finetuned_by_subject": [
+    {
+      "group": "image_processing",
+      "count": 87,
+      "wer_pct": 64.9,
+      "cer_pct": 41.2,
+      "S": 2314,
+      "D": 351,
+      "I": 486,
+      "H": 2190,
+      "N": 4855
+    },
+    {
+      "group": "logic_programming",
+      "count": 130,
+      "wer_pct": 49.05,
+      "cer_pct": 27.74,
+      "S": 3762,
+      "D": 882,
+      "I": 663,
+      "H": 6175,
+      "N": 10819
+    },
+    {
+      "group": "probability",
+      "count": 30,
+      "wer_pct": 30.73,
+      "cer_pct": 16.93,
+      "S": 327,
+      "D": 65,
+      "I": 150,
+      "H": 1372,
+      "N": 1764
+    },
+    {
+      "group": "theory_of_computation",
+      "count": 58,
+      "wer_pct": 72.29,
+      "cer_pct": 47.1,
+      "S": 2322,
+      "D": 334,
+      "I": 704,
+      "H": 1992,
+      "N": 4648
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "model": "C:\\Users\\VICTUS\\Downloads\\dsai 456 Project\\outputs\\models\\whisper-small-egyptian-lectures",
+  "split": "test",
+  "device": "cuda",
+  "num_samples": 305,
+  "total_audio_sec": 9110.07,
+  "inference_time_sec": 92.84,
+  "avg_sec_per_sample": 0.3044,
+  "real_time_factor": 0.0102
+}

@@ -1,0 +1,318 @@
+﻿split,index,subject_id,gender,duration,snr,raw_transcription,normalized_transcription,english_terms
+train,0,probability,1,30.0,40.872154235839844,"السلام عليكم يا شباب عاملين ايه؟
+ااا خلونا بس نكمل مع بعض
+اا دكتور حسن كان بدأ معاكوا course الـ probability المرة اللي فاتت.
+انت قلتوا أتكلم معاكوا overview كده عن الـ course والمادة،
+ويعني ايه probability ويعني ايه sample space؟
+صح؟
+ويعني ايه
+population والفرق بين الـ population والـ sample عارفينه؟
+لأ
+بصوا يا شباب، لو انا بسأل حضراتكم عن آراء
+رأيكوا في الكلية.
+فانتوا دفعة مثلا 200 طالب مثلا.",السلام عليكم يا شباب عاملين ايه؟ ااا خلونا بس نكمل مع بعض اا دكتور حسن كان بدا معاكوا course ال probability المره اللي فاتت انت قلتوا اتكلم معاكوا overview كده عن ال course والماده، ويعني ايه probability ويعني ايه sample space ؟ صح؟ ويعني ايه population والفرق بين ال population وال sample عارفينه؟ لا بصوا يا شباب، لو انا بسال حضراتكم عن اراء رايكوا في الكليه فانتوا دفعه مثلا 200 طالب مثلا,"course, probability, overview, course, probability, sample, space, population, population, sample"
+train,1,probability,1,30.0,38.72093200683594,فانا لما اقول ان انا هسال طالب طالب يعتبر ان انا بسال الـ population كلها. خلاص؟ طب الـ population دي عشان اسالها واحد واحد دي حاجة مجهدة جدا، مكلفة في المال وفي الوقت وفي المجهود. فيبتدي يعمل ايه؟ ياخد منها sample او يعمل منها sampling ياخد sample صغيرة. الـ sample ده ممكن يكون section او جروب واحد او مجموعة منكم اللي موجودين النهاردة. واسالهم واخد ايه؟ أراءهم. تمام كده؟ ده بس الفرق بين الـ sample والـ population. لكن فعليًا,فانا لما اقول ان انا هسال طالب طالب يعتبر ان انا بسال ال population كلها خلاص؟ طب ال population دي عشان اسالها واحد واحد دي حاجه مجهده جدا، مكلفه في المال وفي الوقت وفي المجهود فيبتدي يعمل ايه؟ ياخد منها sample او يعمل منها sampling ياخد sample صغيره ال sample ده ممكن يكون section او جروب واحد او مجموعه منكم اللي موجودين النهارده واسالهم واخد ايه؟ اراءهم تمام كده؟ ده بس الفرق بين ال sample وال population لكن فعليا,"population, population, sample, sampling, sample, sample, section, sample, population"
+train,2,probability,1,30.0,40.325748443603516,احنا محتاجين نتكلم في الـ probability لما تقول الـ probability لو event معين بيحصل لو انت بتتكلم على الـ sample space بتاعتك كل الـ events اللي ممكن تحصل جوه الـ sample بمعنى لو انا عندي مجموعة من الارقام من واحد لـ عشره عايز اختار الارقام اللي اصغر من تلاتة او اللي اكبر من تلاتة او الارقام واحد واتنين صح كده؟ ففي event هيحصل الـ event ده عبارة عن certain outcome,احنا محتاجين نتكلم في ال probability لما تقول ال probability لو event معين بيحصل لو انت بتتكلم علي ال sample space بتاعتك كل ال events اللي ممكن تحصل جوه ال sample بمعني لو انا عندي مجموعه من الارقام من واحد ل عشره عايز اختار الارقام اللي اصغر من تلاته او اللي اكبر من تلاته او الارقام واحد واتنين صح كده؟ ففي event هيحصل ال event ده عباره عن certain outcome,"probability, probability, event, sample, space, events, sample, event, event, certain, outcome"
+train,3,probability,1,30.0,40.317298889160156,"حاجة معينة هتطلع. صح كده؟ طب الـ probability بتاعتها تساوي كام؟
+العدد بتاعها أو حدود أو كم مرة ممكن تحصل على الـ sample space بتاعي كله. فأنا محتاج أتعلم الأول أعد. محتاج أتعلم الأول إيه؟ ازاي أعد الـ sample space بتاعي أو أعد الـ events ازاي أعد.",حاجه معينه هتطلع صح كده؟ طب ال probability بتاعتها تساوي كام؟ العدد بتاعها او حدود او كم مره ممكن تحصل علي ال sample space بتاعي كله فانا محتاج اتعلم الاول اعد محتاج اتعلم الاول ايه؟ ازاي اعد ال sample space بتاعي او اعد ال events ازاي اعد,"probability, sample, space, sample, space, events"
+train,4,probability,1,30.0,40.342838287353516,ما يعرف بال Counting rules. خلاص كده؟ بال Counting rules. أول قاعدة عندي لو في events هتحصل ورا بعض. في events  هتحصل ورا بعض. لو الأولاني حصل بعدد N1 والتاني حصل بعدد N2 والتالت حصل بN3 يبقى عدد مرات حدوثهم مع بعض عدد مرات حدوث,ما يعرف بال counting rules خلاص كده؟ بال counting rules اول قاعده عندي لو في events هتحصل ورا بعض في events هتحصل ورا بعض لو الاولاني حصل بعدد n1 والتاني حصل بعدد n2 والتالت حصل ب n3 يبقي عدد مرات حدوثهم مع بعض عدد مرات حدوث,"counting, rules, counting, rules, events, events, n1, n2, n3"
+train,5,probability,1,30.0,37.57390213012695,"الأول في الثاني في الثالث
+الأول في الثاني في الثالث
+في مشاكل كده؟ أنا بس النهارده هتعلم شويه حاجات.
+هتعلم الcountingالعادي وهتعلم ما يعرف بالfactorial.
+خلاص؟ وهتعلم حاجة اسمها permutation وحاجة اسمها combination.
+اللي هما كانوا بالعربي اسمهم تباديل وتوافيق.
+والمضروب اللي هو الـ factorial.
+خلاص؟ خلينا نعرف",الاول في الثاني في الثالث الاول في الثاني في الثالث في مشاكل كده؟ انا بس النهارده هتعلم شويه حاجات هتعلم ال counting العادي وهتعلم ما يعرف بال factorial خلاص؟ وهتعلم حاجه اسمها permutation وحاجه اسمها combination اللي هما كانوا بالعربي اسمهم تباديل وتوافيق والمضروب اللي هو ال factorial خلاص؟ خلينا نعرف,"counting, factorial, permutation, combination, factorial"
+train,6,probability,1,30.0,40.6407470703125,أه هنا عد عشان نستخدم الكلام ده بعد كده في الـ probability rules بتاعتنا المختلفة. خلاص كده؟ تعالوا كده نشوف أول مثال عندي ونفهمه. واحد رايح يشتري كمبيوتر. خلاص كده؟ الكمبيوتر ده مكون من إيه يا فندم؟ بيقول لي هيختار عنده أربع شاشات هو دخل محل قدامه كام شاشة؟ أربعة. وقدامه كام keyboard؟ اثنين. وقدامه,اه هنا عد عشان نستخدم الكلام ده بعد كده في ال probability rules بتاعتنا المختلفه خلاص كده؟ تعالوا كده نشوف اول مثال عندي ونفهمه واحد رايح يشتري كمبيوتر خلاص كده؟ الكمبيوتر ده مكون من ايه يا فندم؟ بيقول لي هيختار عنده اربع شاشات هو دخل محل قدامه كام شاشه؟ اربعه وقدامه كام keyboard ؟ اثنين وقدامه,"probability, rules, keyboard"
+train,7,probability,1,30.0,38.385528564453125,أربع computer cases اللي هي الـ case نفسها وتلاتة printers. عايز يعمل تشكيلة يا فندم من ده. عايز يعمل تشكيلة هيختار واحد من كل واحد من دول فيعمل جهاز كمبيوتر ويمشي. عنده كام كام computer ممكن يجمعوا؟ أو كام تشكيلة؟ 2 تعالوا نفكر فيها. 2 واحدة واحدة. مش ممكن يختار الشاشة الأولى مع الـ monitor الـ مع الـ مع الـ,اربع computer cases اللي هي ال case نفسها وتلاته printers عايز يعمل تشكيله يا فندم من ده عايز يعمل تشكيله هيختار واحد من كل واحد من دول فيعمل جهاز كمبيوتر ويمشي عنده كام كام computer ممكن يجمعوا؟ او كام تشكيله؟ 2 تعالوا نفكر فيها 2 واحده واحده مش ممكن يختار الشاشه الاولي مع ال monitor ال مع ال مع ال,"computer, cases, case, printers, computer, monitor"
+train,8,probability,1,30.0,37.48955154418945,على الـ monitor الـ monitor الأولى مع الkeyboard الأولى مع ال computer الأول مع printer الأولى وممكن يشتغل computer الـ يختار الـ monitor الثاني مع الأول من كل حاجة. وممكن يختار الشاشة الثالثة مع الأول من كل حاجة. صح؟ وبعدين؟ يختار الشاشة الثانية يختار الشاشة الأولى مع الثاني من كل حاجة ويختار الشاشة الأولى الثانية مع الثاني من كل حاجة، والثانية مع الثالث من كل حاجة.,علي ال monitor ال monitor الاولي مع ال keyboard الاولي مع ال computer الاول مع printer الاولي وممكن يشتغل computer ال يختار ال monitor الثاني مع الاول من كل حاجه وممكن يختار الشاشه الثالثه مع الاول من كل حاجه صح؟ وبعدين؟ يختار الشاشه الثانيه يختار الشاشه الاولي مع الثاني من كل حاجه ويختار الشاشه الاولي الثانيه مع الثاني من كل حاجه، والثانيه مع الثالث من كل حاجه,"monitor, monitor, keyboard, computer, printer, computer, monitor"
+train,9,probability,1,30.0,39.7221794128418,"والرابعة الشاشة التالتة مع صح كده؟
+مديك كل الـ combinations ممكنة.
+طب احنا هنعرف نعد؟ لأ.
+تعالوا نفكر.
+كام طريقة يختار يقدر يختار بيها الشاشة الأولى؟
+الشاشة الأولى
+أربعة
+هم أربع شاشات.
+يبقى يختار يقدر يختار الصح بس يقدر يختار يختار الشاشة الأولى بكام طريقة؟ أربعة.
+ويقدر يختار الـ keyboard بكام طريقة؟ باثنين.
+ويقدر يختار الـ computer نفسه بكام طريقة؟ أربعة.",والرابعه الشاشه التالته مع صح كده؟ مديك كل ال combinations ممكنه طب احنا هنعرف نعد؟ لا تعالوا نفكر كام طريقه يختار يقدر يختار بيها الشاشه الاولي؟ الشاشه الاولي اربعه هم اربع شاشات يبقي يختار يقدر يختار الصح بس يقدر يختار يختار الشاشه الاولي بكام طريقه؟ اربعه ويقدر يختار ال keyboard بكام طريقه؟ باثنين ويقدر يختار ال computer نفسه بكام طريقه؟ اربعه,"combinations, keyboard, computer"
+train,10,probability,1,30.0,39.183101654052734,"اه ويقدر يختار الـ printer بكام طريقة؟ يبقى دول الـ events المختلفة الأولاني أربع أربع مرات ينفع يحصل بأربع طرق والتاني ينفع يحصل باثنين والتالت بأربعة والتالت بكام؟ يبقى تضرب 4 × 2 × 4 × 3
+واضحة اللعبة كده؟ في مشاكل؟ طب هنا الترتيب يفرق؟ لأ ما يفرقش. يعني الترتيب هنا مالوش أي معنى، لو اختار دي الأول أو اختار دي الأول فمفيش الترتيب مالوش أي معنى",اه ويقدر يختار ال printer بكام طريقه؟ يبقي دول ال events المختلفه الاولاني اربع اربع مرات ينفع يحصل باربع طرق والتاني ينفع يحصل باثنين والتالت باربعه والتالت بكام؟ يبقي تضرب 4 2 4 3 واضحه اللعبه كده؟ في مشاكل؟ طب هنا الترتيب يفرق؟ لا ما يفرقش يعني الترتيب هنا مالوش اي معني، لو اختار دي الاول او اختار دي الاول فمفيش الترتيب مالوش اي معني,"printer, events"
+train,11,probability,1,30.0,38.077003479003906,"معنى
+خلاص كده؟
+فدي طريقة إن أنت تقدر تchoose اتفضلي.
+دلوقتي أنا عندي
+الشاشات، كام شاشة؟
+أربعة.
+أنتِ داخلة محل تشتري شاشات زي كده.
+قدامك أربع شاشات.
+تقدري تختاريهم بكام طريقة؟
+يا فندم بص التصوير مالوش أي معنى،
+لأن هي هتاخدها PDF.
+ماشي.
+شاشات.
+الشاشات.
+أربع طرق صح؟
+طب وفي نفس الوقت الkeyboard ممكن تختاريها بكام طريقة؟
+والkeyboard والcomputer نفسه؟",معني خلاص كده؟ فدي طريقه ان انت تقدر ت choose اتفضلي دلوقتي انا عندي الشاشات، كام شاشه؟ اربعه انت داخله محل تشتري شاشات زي كده قدامك اربع شاشات تقدري تختاريهم بكام طريقه؟ يا فندم بص التصوير مالوش اي معني، لان هي هتاخدها pdf ماشي شاشات الشاشات اربع طرق صح؟ طب وفي نفس الوقت ال keyboard ممكن تختاريها بكام طريقه؟ وال keyboard وال computer نفسه؟,"choose, pdf, keyboard, keyboard, computer"
+train,12,probability,1,30.0,37.590702056884766,"والprinter طب انتي عايزة تجيبي بقى عدد الطرق الكلية انك تجمعي من دول اجهزة كمبيوتر. في كام جهاز كمبيوتر بشكل مختلف تقدري تجمعيهم؟ الأربعة في الاتنين في الأربعة في التلاتة.
+يطلع كام؟
+96 طريقة، يعني 96 تجميعة.
+واضحة كده؟
+واضحة يا شباب؟
+طيب.
+ده من الأمثلة اللي أنا بعتبرها من أحسن الحاجات اللي انت ممكن إن شاء الله",وال printer طب انتي عايزه تجيبي بقي عدد الطرق الكليه انك تجمعي من دول اجهزه كمبيوتر في كام جهاز كمبيوتر بشكل مختلف تقدري تجمعيهم؟ الاربعه في الاتنين في الاربعه في التلاته يطلع كام؟ 96 طريقه، يعني 96 تجميعه واضحه كده؟ واضحه يا شباب؟ طيب ده من الامثله اللي انا بعتبرها من احسن الحاجات اللي انت ممكن ان شاء الله,printer
+train,13,probability,1,30.0,38.38935089111328,فاهمين بيها. أنتم عارفين أرقام التليفونات بتاعتكم؟ زمان تليفونات الأردي. أو لحد دلوقتي. مش دايمًا بيبقى فيه ال area code اللي هو بتاع القاهرة أو إسكندرية أو كده؟ ده عبارة عن كام digit؟ 0 2 0 3 في بعض المحافظات ثلاثة. هنفترض إن هما كام digit؟ 0 إيه؟ 0 وكام و digit كمان؟ خلاص؟ وبعد كده رقم التليفون نفسه مكون من سبع أرقام. ينفع التكرار في أرقام التليفون ولا ما ينفعش؟,فاهمين بيها انتم عارفين ارقام التليفونات بتاعتكم؟ زمان تليفونات الاردي او لحد دلوقتي مش دايما بيبقي فيه ال area code اللي هو بتاع القاهره او اسكندريه او كده؟ ده عباره عن كام digit ؟ 0 2 0 3 في بعض المحافظات ثلاثه هنفترض ان هما كام digit ؟ 0 ايه؟ 0 وكام و digit كمان؟ خلاص؟ وبعد كده رقم التليفون نفسه مكون من سبع ارقام ينفع التكرار في ارقام التليفون ولا ما ينفعش؟,"area, code, digit, digit, digit"
+train,14,probability,1,30.0,38.37689971923828,"ينفع
+لا
+تكرار ده
+ينفع ده واحد وده واحد
+اه ايوه ده ده التكرار
+لا ما هو فين تكرار تاني؟ ما ينفعش رقمين زي بعض
+لكن التكرار ك individual numbers ينفع
+ك أعداد منفردة ينفع
+في مرة أقول لك ما ينفعش التكرار
+تعالوا بقى نفهم الحتتين دول
+أقول لك لو اخترت الواحد هنا ما يقدرش يختاره هنا
+لو اخترت الاتنين هنا ما ينفعش أختاره
+هنا",ينفع لا تكرار ده ينفع ده واحد وده واحد اه ايوه ده ده التكرار لا ما هو فين تكرار تاني؟ ما ينفعش رقمين زي بعض لكن التكرار ك individual numbers ينفع ك اعداد منفرده ينفع في مره اقول لك ما ينفعش التكرار تعالوا بقي نفهم الحتتين دول اقول لك لو اخترت الواحد هنا ما يقدرش يختاره هنا لو اخترت الاتنين هنا ما ينفعش اختاره هنا,"individual, numbers"
+train,15,probability,1,30.0,37.82090377807617,"لو قلت لك ده ما ينفعش، هتفرق الإجابة.
+نشغل دماغنا ومش عايزين نحفظ.
+الCounting بالذات مش محتاجة حفظ هي فهم.
+واحدة واحدة.
+يقول لك إن أنا في certain city، في مدينة معينة. يعني إيه certain city؟ في القاهرة. القاهرة ده هينفع غير ده غير زيرو اتنين؟
+فده وده مش هيتغيروا.
+يبقى هو عدد مرات تكرار حدوث الرقمين دول واحد وواحد.
+طب لو كنت",لو قلت لك ده ما ينفعش، هتفرق الاجابه نشغل دماغنا ومش عايزين نحفظ ال counting بالذات مش محتاجه حفظ هي فهم واحده واحده يقول لك ان انا في certain city ، في مدينه معينه يعني ايه certain city ؟ في القاهره القاهره ده هينفع غير ده غير زيرو اتنين؟ فده وده مش هيتغيروا يبقي هو عدد مرات تكرار حدوث الرقمين دول واحد وواحد طب لو كنت,"counting, certain, city, certain, city"
+train,16,probability,1,30.0,38.05242919921875,"أنا قلت لك إن الكود ده ممكن يتغير
+يبقى ده تكرار حدوثه ممكن يتغير بكام طريقة؟
+تسعة تسعة؟
+من واحد لتسعة لا مش عشرة ما ينفعش زيرو زيرو
+انا بقول لك كده في المسألة
+ده ينفع من واحد لكام؟
+لتسعة
+يبقى من طب لو أنا قلت لك في certain city يبقى ده رقم زيرو ده رقم
+واحد أو صفر اتنين
+اللي يهمني ينفع أختارهم بكام طريقة؟
+أنا بقول لك الأولاني لازم يبقى صفر",انا قلت لك ان الكود ده ممكن يتغير يبقي ده تكرار حدوثه ممكن يتغير بكام طريقه؟ تسعه تسعه؟ من واحد لتسعه لا مش عشره ما ينفعش زيرو زيرو انا بقول لك كده في المساله ده ينفع من واحد لكام؟ لتسعه يبقي من طب لو انا قلت لك في certain city يبقي ده رقم زيرو ده رقم واحد او صفر اتنين اللي يهمني ينفع اختارهم بكام طريقه؟ انا بقول لك الاولاني لازم يبقي صفر,"certain, city"
+train,17,probability,1,30.0,38.18164825439453,طب انت هتختار الصفر بكام طريقة؟ طب ده لازم يبقى واتنين. تختار الاتنين بكام طريقة؟ يبقى أما أقول لك فيه حاجة لازم هتنزل بقيمة معينة يبقى أنا معنديش مجال اختيار. يبقى أو طرق الاختيار كام واحدة؟ أنا بقول لك طرق الاختيار هنا، أنا بقول لك عد طرق الاختيار. طيب بقية الأرقام تنفع من كام لكام؟ كام؟ كلها؟ لا. طيب تعالوا بقى نقول حاجة حلوة أوي. أي,طب انت هتختار الصفر بكام طريقه؟ طب ده لازم يبقي واتنين تختار الاتنين بكام طريقه؟ يبقي اما اقول لك فيه حاجه لازم هتنزل بقيمه معينه يبقي انا معنديش مجال اختيار يبقي او طرق الاختيار كام واحده؟ انا بقول لك طرق الاختيار هنا، انا بقول لك عد طرق الاختيار طيب بقيه الارقام تنفع من كام لكام؟ كام؟ كلها؟ لا طيب تعالوا بقي نقول حاجه حلوه اوي اي,
+train,18,probability,1,30.0,36.45160675048828,"رقم جوه ينفع زيرو ما عدا أول رقم.
+في رقم تليفون بيبتدي بـ زيرو؟
+ساعتها ما كانش فيه.
+أي رقم تليفون ما ينفعش رقم تليفون، أنا بقول لك ما ينفعش رقم تليفون يبتدي بكام؟
+زيرو.
+زيرو. يبقى ده تقدر من كام لكام؟
+من واحد لتسعة. يبقى قدامي كام طريقة أكتب بيها الرقم ده؟ يعني أقدر أعمل كام رقم تليفون بالطريقة دي؟
+تسع من واحد لتسعة.
+طب والباقي؟
+من صفر لتسعة. يبقى كام أو كام طريقة لاختيار؟",رقم جوه ينفع زيرو ما عدا اول رقم في رقم تليفون بيبتدي ب زيرو؟ ساعتها ما كانش فيه اي رقم تليفون ما ينفعش رقم تليفون، انا بقول لك ما ينفعش رقم تليفون يبتدي بكام؟ زيرو زيرو يبقي ده تقدر من كام لكام؟ من واحد لتسعه يبقي قدامي كام طريقه اكتب بيها الرقم ده؟ يعني اقدر اعمل كام رقم تليفون بالطريقه دي؟ تسع من واحد لتسعه طب والباقي؟ من صفر لتسعه يبقي كام او كام طريقه لاختيار؟,
+train,19,probability,1,30.0,37.73860168457031,عشرة. عشرة. فعشان كده أقدر أكون كام رقم؟ الأولاني 1. والثاني 1 يبقى 1 في 1. لكن هنا أقدر أكون أكتب أختار رقم من كام؟ من تسعة. وهنا أختار رقم من كام؟ وهنا من عشرة وهنا من عشرة وهنا من عشرة وهنا من عشرة وهنا من عشرة. يبقى عندك كام تليفون تقدر تعملهم بالطريقة دي من سبع أرقام؟ تسعة مليون.,عشره عشره فعشان كده اقدر اكون كام رقم؟ الاولاني 1 والثاني 1 يبقي 1 في 1 لكن هنا اقدر اكون اكتب اختار رقم من كام؟ من تسعه وهنا اختار رقم من كام؟ وهنا من عشره وهنا من عشره وهنا من عشره وهنا من عشره وهنا من عشره يبقي عندك كام تليفون تقدر تعملهم بالطريقه دي من سبع ارقام؟ تسعه مليون,
+val,0,nlp,0,30.0,37.83726501464844,"السلام عليكم يا شباب، النهارده المحاضرة الرابعة إن شاء الله.
+اخدنا إيه التلات مرات اللي فاتوا؟
+دي مادة إيه إن شاء الله؟
+خدنا شوية pre-processing أو اللي بنسميهم الbasic text processing، كانوا ست أو سبع حاجات ولا تمن حاجات مش فاكرة. اللي هما إيه؟ stemming, lemmatization, post-tagging, named entity recognition.",السلام عليكم يا شباب، النهارده المحاضره الرابعه ان شاء الله اخدنا ايه التلات مرات اللي فاتوا؟ دي ماده ايه ان شاء الله؟ خدنا شويه pre-processing او اللي بنسميهم ال basic text processing ، كانوا ست او سبع حاجات ولا تمن حاجات مش فاكره اللي هما ايه؟ stemming lemmatization post-tagging named entity recognition,"pre processing, basic, text, processing, stemming, lemmatization, post tagging, named, entity, recognition"
+val,1,nlp,0,30.0,41.301025390625,"إيه تاني؟
+tokenization segmentation
+إيه كمان؟ chunking
+وإيه كمان؟
+الإيه؟
+اللي هو الـ post tagging part of speech tagging
+طيب كل الحاجات دي قلنا مش شرط إن كلها تتعمل في كل application في بعض الـ applications بيعملوا كل الكلام ده في بعض الـ applications تقول لا أنا مش محتاج أعمل خطوة مثلاً post tagging مش مش محتاج أعمل stemming فـ فـ في حاجات",ايه تاني؟ tokenization segmentation ايه كمان؟ chunking وايه كمان؟ الايه؟ اللي هو ال post tagging part of speech tagging طيب كل الحاجات دي قلنا مش شرط ان كلها تتعمل في كل application في بعض ال applications بيعملوا كل الكلام ده في بعض ال applications تقول لا انا مش محتاج اعمل خطوه مثلا post tagging مش مش محتاج اعمل stemming ف ف في حاجات,"tokenization, segmentation, chunking, post, tagging, part, speech, tagging, application, applications, applications, post, tagging, stemming"
+val,2,nlp,0,30.0,38.08430480957031,"Optional وحاجات بتتعمل mandatory.
+أه طيب، النهارده هنتكلم على إيه؟ نبدأ الشغل بقى into details إن أنا لما بدخل في الـ words نفسها والريليشن ما بين الـ words وبعد كده بعمل حاجة اسمها اطلع بقى features بتاعتي اللي هي الـ word embedding والـ word vector والـ اللي هو الـ text vector وبعد كده هنتكلم عن الـ evaluation metrics اللي أنا بعد أما بعمل الـ application بتاعت الـ NLP إزاي أعملها evaluation وأشوف إذا كانت هي الـ accuracy بتاعتها كويسة ولا لأ.",optional وحاجات بتتعمل mandatory اه طيب، النهارده هنتكلم علي ايه؟ نبدا الشغل بقي into details ان انا لما بدخل في ال words نفسها والريليشن ما بين ال words وبعد كده بعمل حاجه اسمها اطلع بقي features بتاعتي اللي هي ال word embedding وال word vector وال اللي هو ال text vector وبعد كده هنتكلم عن ال evaluation metrics اللي انا بعد اما بعمل ال application بتاعت ال nlp ازاي اعملها evaluation واشوف اذا كانت هي ال accuracy بتاعتها كويسه ولا لا,"optional, mandatory, details, words, words, features, word, embedding, word, vector, text, vector, evaluation, metrics, application, nlp, evaluation, accuracy"
+val,3,nlp,0,30.0,50.844696044921875,"the quote of today
+هنتكلم النهارده عن إيه text corpora
+word meaning and relations, word embeddings, text vectors, evaluation matrix, and confusion matrix.
+طيب
+إيه هي ال corpora in NLP؟ يعني إيه corpora؟
+Corpora دي كلمة بالEnglish ال plural أو الجمع بتاع كلمة إيه corpus؟
+يعني إيه corpus؟ ده تعريف corpus في",the quote of today هنتكلم النهارده عن ايه text corpora word meaning and relations word embeddings text vectors evaluation matrix and confusion matrix طيب ايه هي ال corpora in nlp ؟ يعني ايه corpora ؟ corpora دي كلمه بال english ال plural او الجمع بتاع كلمه ايه corpus ؟ يعني ايه corpus ؟ ده تعريف corpus في,"quote, today, text, corpora, word, meaning, relations, word, embeddings, text, vectors, evaluation, matrix, confusion, matrix, corpora, nlp, corpora, corpora, english, plural, corpus, corpus, corpus"
+val,4,nlp,0,30.0,40.09077453613281,"يليها أكثر من معنى.
+اللي يهمني فيهم المعنى الأولاني والمعنى الرابع.
+المعنى الأولاني بيقول لي: a large or complete collection of writings.
+المعنى الرابع بيقول لي: in linguistics, هي body of utterances as words or sentences assumed to be representative of an of an unused of and used for lexical, grammatical or other linguistics analysis.
+اللي يهمني هنا التعريف الأولاني.",يليها اكثر من معني اللي يهمني فيهم المعني الاولاني والمعني الرابع المعني الاولاني بيقول لي a large or complete collection of writings المعني الرابع بيقول لي in linguistics هي body of utterances as words or sentences assumed to be representative of an of an unused of and used for lexical grammatical or other linguistics analysis اللي يهمني هنا التعريف الاولاني,"large, complete, collection, writings, linguistics, body, utterances, words, sentences, assumed, representative, unused, used, lexical, grammatical, other, linguistics, analysis"
+val,5,nlp,0,30.0,38.593082427978516,"هو ده اللي انا هشتغل عليه، corpus في ال natural language processing يعني مجموعة ال documents اللي انا بشتغل عليها.
+يعني انا عندي ال لما انا بعمل tokenization، أقل unit عندي اللي هو token.
+ال token بيكون sentence، ال sentence بتكون مجموعة sentences بتبقى paragraph، ال paragraph بيكون ال document.
+وبعد كده ال مجموعة ال documents بتتسمى ال corpus بتاعتي.
+هي دي اللي انا إيه بشتغل عليها ك natural language processing.
+طيب.",هو ده اللي انا هشتغل عليه، corpus في ال natural language processing يعني مجموعه ال documents اللي انا بشتغل عليها يعني انا عندي ال لما انا بعمل tokenization ، اقل unit عندي اللي هو token ال token بيكون sentence ، ال sentence بتكون مجموعه sentences بتبقي paragraph ، ال paragraph بيكون ال document وبعد كده ال مجموعه ال documents بتتسمي ال corpus بتاعتي هي دي اللي انا ايه بشتغل عليها ك natural language processing طيب,"corpus, natural, language, processing, documents, tokenization, unit, token, token, sentence, sentence, sentences, paragraph, paragraph, document, documents, corpus, natural, language, processing"
+val,6,nlp,0,30.0,45.73686218261719,"فيها معاني ثانية طبعا ده من الـ website بتاع dictionary.com بس زي ما قلنا يهمني المعنى الأولاني والايه والرابع.
+الـ corpora في NLP هي عبارة عن إيه؟
+(unclear sound)
+ممم؟
+عايزين التكييف يا أستاذ.
+(unclear speech)
+يبقى الـ corpora",فيها معاني ثانيه طبعا ده من ال website بتاع dictionary com بس زي ما قلنا يهمني المعني الاولاني والايه والرابع ال corpora في nlp هي عباره عن ايه؟ unclear sound ممم؟ عايزين التكييف يا استاذ unclear speech يبقي ال corpora,"website, dictionary, com, corpora, nlp, unclear, sound, unclear, speech, corpora"
+val,7,nlp,0,30.0,29.644466400146484,"to understand and model how language works, we need empirical evidence. Ideally, naturally occurring corpora serve as realistic samples of language. يعني إيه الكلام ده؟ corpora أو corpus أو اللي هي مجموعة الـ documents اللي عندي هي دي اللي أنا هبدأ أشتغل عليها أي application سواء بعمل information retrieval أو بعمل search engine مثلاً، بعمل sentiment analysis يبقى هي مجموعة الـ text أو مجموعة الـ tweets اللي أنا بشتغل عليها.",to understand and model how language works we need empirical evidence ideally naturally occurring corpora serve as realistic samples of language يعني ايه الكلام ده؟ corpora او corpus او اللي هي مجموعه ال documents اللي عندي هي دي اللي انا هبدا اشتغل عليها اي application سواء بعمل information retrieval او بعمل search engine مثلا، بعمل sentiment analysis يبقي هي مجموعه ال text او مجموعه ال tweets اللي انا بشتغل عليها,"understand, model, language, works, need, empirical, evidence, ideally, naturally, occurring, corpora, serve, realistic, samples, language, corpora, corpus, documents, application, information, retrieval, search, engine, sentiment, analysis, text, tweets"
+val,8,nlp,0,30.0,40.21464538574219,"فال corpus غير اللي جواها the text نفسه اللي انا بشتغل عليها جواها كمان meta data. ايه هي the meta data؟ meta data عادة معناها ان هي the data of data أو the information of data. يعني الداتا نفسها اللي هشتغل عليها اللي هي the text وthe meta data اللي هو مثلا لو انا ده book فمين the author؟ the date of publishing، the topic، the publication، شويه داتا about the text اللي جوه.
+ليه بنحتاج",فال corpus غير اللي جواها the text نفسه اللي انا بشتغل عليها جواها كمان meta data ايه هي the meta data ؟ meta data عاده معناها ان هي the data of data او the information of data يعني الداتا نفسها اللي هشتغل عليها اللي هي the text و the meta data اللي هو مثلا لو انا ده book فمين the author ؟ the date of publishing ، the topic ، the publication ، شويه داتا about the text اللي جوه ليه بنحتاج,"corpus, text, meta, data, meta, data, meta, data, data, data, information, data, text, meta, data, book, author, date, publishing, topic, publication, text"
+val,9,nlp,0,30.0,31.337291717529297,"next
+كبرى أول حاجة evaluate system
+لو أنا good science requires controlled experimentation good engineering requires benchmark
+يعني إيه الكلام ده؟
+ال science لو أنا شغالة في science بيحتاج experiments
+عشان approve أو evaluate إن ال assumption بتاعي ده صح ولا غلط
+بطلع results عاملة إزاي؟
+طب أنا لو شغالة engineering
+ده في المطلق يعني مش في ال
+engineering",next كبري اول حاجه evaluate system لو انا good science requires controlled experimentation good engineering requires benchmark يعني ايه الكلام ده؟ ال science لو انا شغاله في science بيحتاج experiments عشان approve او evaluate ان ال assumption بتاعي ده صح ولا غلط بطلع results عامله ازاي؟ طب انا لو شغاله engineering ده في المطلق يعني مش في ال engineering,"evaluate, system, good, science, requires, controlled, experimentation, good, engineering, requires, benchmark, science, science, experiments, approve, evaluate, assumption, results, engineering, engineering"
+val,10,nlp,0,30.0,31.26038360595703,دي عموما بيحتاج benchmark. benchmark يعني ايه؟ يعني reference للحاجة الصح. فالcorpus بتاعتي دي هي الreference اللي أنا هشتغل عليها اللي هقدر منها أقول مثلا لو هعمل classification للdocuments دي topic modeling مثلا. فأنا عارفة إن دول مثلا تبع topic معين ودول تبع topic معين وهكذا. فببقى محتاج benchmark اللي هي الحاجه اللي هrefer ليها إن أنا أقول إن دي الapplication بتاعتي شغالة صح ولا غلط. فده أحد أسباب استخدام الtext,دي عموما بيحتاج benchmark benchmark يعني ايه؟ يعني reference للحاجه الصح فال corpus بتاعتي دي هي ال reference اللي انا هشتغل عليها اللي هقدر منها اقول مثلا لو هعمل classification لل documents دي topic modeling مثلا فانا عارفه ان دول مثلا تبع topic معين ودول تبع topic معين وهكذا فببقي محتاج benchmark اللي هي الحاجه اللي ه refer ليها ان انا اقول ان دي ال application بتاعتي شغاله صح ولا غلط فده احد اسباب استخدام ال text,"benchmark, benchmark, reference, corpus, reference, classification, documents, topic, modeling, topic, topic, benchmark, refer, application, text"
+val,11,nlp,0,30.0,37.219539642333984,"to help NLP systems work well
+زي الـ machine learning techniques عشان أشتغل بأي machine learning model لازم يبقى عندي dataset الـ dataset دي اللي هي الـ corpus بتاعتي اللي جواها الـ text اللي هشتغل عليها. لو أنا شغالة classification زي ما قلنا ببقى already عارفة الـ label بتاع الـ data بتاعتي. لو شغالة مثلاً supervised لو شغالة unsupervised هبقى عندي الـ data ومش عارفة الإيه الـ label بتاعها.
+
+فهي بتساعدني الـ corpus دي",to help nlp systems work well زي ال machine learning techniques عشان اشتغل باي machine learning model لازم يبقي عندي dataset ال dataset دي اللي هي ال corpus بتاعتي اللي جواها ال text اللي هشتغل عليها لو انا شغاله classification زي ما قلنا ببقي already عارفه ال label بتاع ال data بتاعتي لو شغاله مثلا supervised لو شغاله unsupervised هبقي عندي ال data ومش عارفه الايه ال label بتاعها فهي بتساعدني ال corpus دي,"help, nlp, systems, work, machine, learning, techniques, machine, learning, model, dataset, dataset, corpus, text, classification, already, label, data, supervised, unsupervised, data, label, corpus"
+val,12,nlp,0,30.0,37.36326217651367,"أنا evaluate ال system بتاعي وإن أنا لو أنا هشتغل على machine learning methods أو data driven methods يبقى عندي ال data بتاعتي اللي أنا هشتغل عليها وبتساعدني في عملية ال learning وال training
+دي من أشهر ال corpora ال English اللي بتستخدم
+ده for your info وبتجاب من linguistic data consortium LDC ده من أشهر الأماكن أو ال open",انا evaluate ال system بتاعي وان انا لو انا هشتغل علي machine learning methods او data driven methods يبقي عندي ال data بتاعتي اللي انا هشتغل عليها وبتساعدني في عمليه ال learning وال training دي من اشهر ال corpora ال english اللي بتستخدم ده for your info وبتجاب من linguistic data consortium ldc ده من اشهر الاماكن او ال open,"evaluate, system, machine, learning, methods, data, driven, methods, data, learning, training, corpora, english, info, linguistic, data, consortium, ldc, open"
+val,13,nlp,0,30.0,27.86016273498535,في الأول في ال university libraries يعني وشغال على ال NLP وفيها corpora كتير. من ضمنها الحاجات دي، كل واحد ال text بتاعه عبارة عن كام text، كام كلمة، عليه POS tag ولا لأ. هنا مثلا بتاع Google ال gram ده 5 مليون كتاب، 500 billion words وهكذا. فدول من أشهر ال ال English corpora data sets يعني. طب أنا هاجي في الامتحان أسألك قول لي,في الاول في ال university libraries يعني وشغال علي ال nlp وفيها corpora كتير من ضمنها الحاجات دي، كل واحد ال text بتاعه عباره عن كام text ، كام كلمه، عليه pos tag ولا لا هنا مثلا بتاع google ال gram ده 5 مليون كتاب، 500 billion words وهكذا فدول من اشهر ال ال english corpora data sets يعني طب انا هاجي في الامتحان اسالك قول لي,"university, libraries, nlp, corpora, text, text, pos, tag, google, gram, billion, words, english, corpora, data, sets"
+val,14,nlp,0,30.0,22.11962890625,"هي إيه هي English data sets لا ده for your info لو حد عايز يشتغل عليهم في project بتاع المادة أو بتاع الـ
+
+طيب
+الـ text نفسه بقى اللي جوه أو الـ file format نفسه اللي جوه الـ corpus
+الـ corpus زي ما قلنا هي مجموعة الـ documents فالـ documents دي عبارة عن files
+ففي كذا markup format بتستخدم دايماً في الـ NLP applications
+الـ file بتاعي نفسه اللي هشتغل عليه ممكن يبقى الـ extension بتاعه أو الـ format",هي ايه هي english data sets لا ده for your info لو حد عايز يشتغل عليهم في project بتاع الماده او بتاع ال طيب ال text نفسه بقي اللي جوه او ال file format نفسه اللي جوه ال corpus ال corpus زي ما قلنا هي مجموعه ال documents فال documents دي عباره عن files ففي كذا markup format بتستخدم دايما في ال nlp applications ال file بتاعي نفسه اللي هشتغل عليه ممكن يبقي ال extension بتاعه او ال format,"english, data, sets, info, project, text, file, format, corpus, corpus, documents, documents, files, markup, format, nlp, applications, file, extension, format"
+test,0,image_processing,0,30.0,16.668140411376953,"ودي تقريبًا ااا آخر session
+المرة اللي فاتت اتكلمنا على ازاي بعمل digitization للـ image
+وازاي بنعمل representation ليها في الـ domain
+زي ما بنعمل sampling و quantization
+وازاي بـ represent الـ colors
+ويعني إيه resolution
+وقلنا كذا نوع من أنواع الـ resolution",ودي تقريبا ااا اخر session المره اللي فاتت اتكلمنا علي ازاي بعمل digitization لل image وازاي بنعمل representation ليها في ال domain زي ما بنعمل sampling و quantization وازاي ب represent ال colors ويعني ايه resolution وقلنا كذا نوع من انواع ال resolution,"session, digitization, image, representation, domain, sampling, quantization, represent, colors, resolution, resolution"
+test,1,image_processing,0,30.0,16.615806579589844,"resolution الكلمة اللي فاتت على ثلاث أنواع. مين فاكر حاجة فيهم؟
+تمام. قلنا في pixel resolution. الـ pixel resolution دي اللي هي عبارة عن simply عدد الـ pixels. كل ما زادت كل ما ده كان أحسن.
+لأنه الـ pixel",resolution الكلمه اللي فاتت علي ثلاث انواع مين فاكر حاجه فيهم؟ تمام قلنا في pixel resolution ال pixel resolution دي اللي هي عباره عن simply عدد ال pixels كل ما زادت كل ما ده كان احسن لانه ال pixel,"resolution, pixel, resolution, pixel, resolution, simply, pixels, pixel"
+test,2,image_processing,0,30.0,17.86417579650879,"بتزيد، حجمها بيقل، وباخد sampling details ادق. الquality بتاعة الصورة بتبقى أفضل.
+وقلنا إن دي مرتبطة بالprocess بتاعة sampling. عدد الpixels ده هو عدد الsamples اللي أنا باخدها من الsignal بتاعتي.
+الintensity resolution قلنا برضه إن هي مرتبطة بالquantization، وهو عدد الintensity levels اللي أنا quantize بيهم X و Y.",بتزيد، حجمها بيقل، وباخد sampling details ادق ال quality بتاعه الصوره بتبقي افضل وقلنا ان دي مرتبطه بال process بتاعه sampling عدد ال pixels ده هو عدد ال samples اللي انا باخدها من ال signal بتاعتي ال intensity resolution قلنا برضه ان هي مرتبطه بال quantization ، وهو عدد ال intensity levels اللي انا quantize بيهم x و y,"sampling, details, quality, process, sampling, pixels, samples, signal, intensity, resolution, quantization, intensity, levels, quantize"
+test,3,image_processing,0,30.0,16.42306137084961,المطابق لعدد الـ bits اللي انا set فيه الـ color. فـ قلنا كل ما عدد الـ bits ده زاد كل ما عدد الـ intensity levels هقدر ازودها.,المطابق لعدد ال bits اللي انا set فيه ال color ف قلنا كل ما عدد ال bits ده زاد كل ما عدد ال intensity levels هقدر ازودها,"bits, set, color, bits, intensity, levels"
+test,4,image_processing,0,30.0,13.95637035369873,"لانه عدد الـ intensity levels بيبقى هو to the power عدد الـ bits اللي انا save فيه.
+اخر حاجه بقى اللي هي الـ spatial distribution اللي هي قلنا معتمده على الـ capturing device نفسه ودي بتبان اكتر في الـ distant imaging لما اكون باخد صوره من على بعد.
+فبتبقى الـ pixel الواحده بتـ capture details كتير او مساحه كبيره من على الـ
+الـ scene اللي انا يعني بعمله capture.
+فقلنا الـ",لانه عدد ال intensity levels بيبقي هو to the power عدد ال bits اللي انا save فيه اخر حاجه بقي اللي هي ال spatial distribution اللي هي قلنا معتمده علي ال capturing device نفسه ودي بتبان اكتر في ال distant imaging لما اكون باخد صوره من علي بعد فبتبقي ال pixel الواحده بت capture details كتير او مساحه كبيره من علي ال ال scene اللي انا يعني بعمله capture فقلنا ال,"intensity, levels, power, bits, save, spatial, distribution, capturing, device, distant, imaging, pixel, capture, details, scene, capture"
+test,5,image_processing,0,30.0,16.35556983947754,"resolution دي أو الـ device resolution اللي هي الـ pixel الواحدة شايلة مساحة قد إيه من الـ 2D scene اللي عندي.
+طيب النهاردة بقى هنتكلم على الـ image enhancement.
+ااه
+احنا المرة اللي فاتت قلنا إن في عندي حاجة اسمها enhancement، في حاجة اسمها restoration. الـ enhancement والـ restoration الاتنين الهدف منهم واحد اللي هو إن أنا أحسن الـ quality بتاعت الصورة.
+بس",resolution دي او ال device resolution اللي هي ال pixel الواحده شايله مساحه قد ايه من ال 2d scene اللي عندي طيب النهارده بقي هنتكلم علي ال image enhancement ااه احنا المره اللي فاتت قلنا ان في عندي حاجه اسمها enhancement ، في حاجه اسمها restoration ال enhancement وال restoration الاتنين الهدف منهم واحد اللي هو ان انا احسن ال quality بتاعت الصوره بس,"resolution, device, resolution, pixel, scene, image, enhancement, enhancement, restoration, enhancement, restoration, quality"
+test,6,image_processing,0,30.0,14.259843826293945,"في فرق بين enhancement وبين restoration في فرق كبير.
+الفرق بين enhancement and restoration هي إيه؟
+هي إن أنا ممكن أعمل enhancement ده أو restoration ده الـ universal way. يعني أنا لو عندي صورة مضرة بشتغل عليها في حد تمام من ورايا.
+أما restoration بتاع دي case اللي هو حاجة معينة كده مشكلة معينة.
+فأنا بعملها أنا كده خلصت. تمام.
+الـ enhancement هي حاجة subjective ملهاش measurement. فإحنا لما بنقول إن الصورة باهتة معنديش measurement.",في فرق بين enhancement وبين restoration في فرق كبير الفرق بين enhancement and restoration هي ايه؟ هي ان انا ممكن اعمل enhancement ده او restoration ده ال universal way يعني انا لو عندي صوره مضره بشتغل عليها في حد تمام من ورايا اما restoration بتاع دي case اللي هو حاجه معينه كده مشكله معينه فانا بعملها انا كده خلصت تمام ال enhancement هي حاجه subjective ملهاش measurement فاحنا لما بنقول ان الصوره باهته معنديش measurement,"enhancement, restoration, enhancement, restoration, enhancement, restoration, universal, way, restoration, case, enhancement, subjective, measurement, measurement"
+test,7,image_processing,0,30.0,15.866992950439453,اللي هي لقطه الـ. هي. محتاجه افتحها قد ايه عشان تبقى كويسه مفيش حاجه اسمها كده. فأنا بفتح واغير في الـ brightness لحد ما بكون أنا satisfied أنا شايفاها كده كويسه. أما الـ restoration بيبقى فيه مشكله المشكله دي اقدر اجيب لها mathematical model وعشان اعمل restoration للـ image بعكس الموديل ده فبجيب to the power -1 للموديل بتاع المشكله اللي أنا جبته وبعمل له apply على الصورة وبالتالي فهي حاجه ليها,اللي هي لقطه ال هي محتاجه افتحها قد ايه عشان تبقي كويسه مفيش حاجه اسمها كده فانا بفتح واغير في ال brightness لحد ما بكون انا satisfied انا شايفاها كده كويسه اما ال restoration بيبقي فيه مشكله المشكله دي اقدر اجيب لها mathematical model وعشان اعمل restoration لل image بعكس الموديل ده فبجيب to the power 1 للموديل بتاع المشكله اللي انا جبته وبعمل له apply علي الصوره وبالتالي فهي حاجه ليها,"brightness, satisfied, restoration, mathematical, model, restoration, image, power, apply"
+test,8,image_processing,0,30.0,15.083904266357422,أقرب أنا عايز أقول إن Image degradation دي حاجة إحنا بنعملها عشان نشيل الـ degradation اللي حصل فيها. إحنا بقى النهارده والمرة الجاية واللي بعدها غالباً هنتكلم في الـ enhancement. الـ enhancement زي ما قلنا هي هنتكلم فيها يعني في ثلاثة points النهارده اللي هما يعني إيه image enhancement إيه هي الـ parameters اللي أنا ممكن enhancement فيها وdomains وهنأخذ نوعين,اقرب انا عايز اقول ان image degradation دي حاجه احنا بنعملها عشان نشيل ال degradation اللي حصل فيها احنا بقي النهارده والمره الجايه واللي بعدها غالبا هنتكلم في ال enhancement ال enhancement زي ما قلنا هي هنتكلم فيها يعني في ثلاثه points النهارده اللي هما يعني ايه image enhancement ايه هي ال parameters اللي انا ممكن enhancement فيها و domains وهناخذ نوعين,"image, degradation, degradation, enhancement, enhancement, points, image, enhancement, parameters, enhancement, domains"
+test,9,image_processing,0,30.0,16.61594009399414,"enhancement
+والمرة الجاية
+إيه هي بقى ال enhancement قلنا ان انا
+بشيل بعض المشاكل الموجودة في الصورة
+زي مثلا ال example اللي موجود ده انا عندي صورة blurred
+يعني تفاصيلها مش واضحة
+و noisy
+فيها noise
+فاقدر ان انا اعمل لها enhancement
+بحيث ان تفاصيلها تكون اوضح وال noise اللي فيها تبقى اقل
+ده example تاني",enhancement والمره الجايه ايه هي بقي ال enhancement قلنا ان انا بشيل بعض المشاكل الموجوده في الصوره زي مثلا ال example اللي موجود ده انا عندي صوره blurred يعني تفاصيلها مش واضحه و noisy فيها noise فاقدر ان انا اعمل لها enhancement بحيث ان تفاصيلها تكون اوضح وال noise اللي فيها تبقي اقل ده example تاني,"enhancement, enhancement, example, blurred, noisy, noise, enhancement, noise, example"
+test,10,image_processing,0,30.0,17.748666763305664,"هنا إيه المشكلة اللي في الصورة؟
+الجزء الشمال ده شوية مظلم صح؟ هنا منور عادي وهنا مظلم. بعد ما عملتلها enhancement ابتديت أشوف الجزء اللي كان مظلم ده، ابتدى يوضح تفاصيله بقت أوضح. فدي حاجة ممكن أعملها في ال enhancement.
+طيب هنا الفرق بين الشمال واليمين إيه؟",هنا ايه المشكله اللي في الصوره؟ الجزء الشمال ده شويه مظلم صح؟ هنا منور عادي وهنا مظلم بعد ما عملتلها enhancement ابتديت اشوف الجزء اللي كان مظلم ده، ابتدي يوضح تفاصيله بقت اوضح فدي حاجه ممكن اعملها في ال enhancement طيب هنا الفرق بين الشمال واليمين ايه؟,"enhancement, enhancement"
+test,11,image_processing,0,30.0,18.15009307861328,"يعني الإضاءة أعلى
+هي السرعة أبطأ
+الألوان بتاعتها زاهية أكتر
+okay
+فده بنسميه contrast
+دي مشكلة contrast هنا
+الcontrast مش واضح
+هو فيه ألوان بس مش واضح
+اللون نفسه مش واضح
+ماقدرش أقول إن الصورة غامقة
+لا هي مش غامقة هي فيها",يعني الاضاءه اعلي هي السرعه ابطا الالوان بتاعتها زاهيه اكتر okay فده بنسميه contrast دي مشكله contrast هنا ال contrast مش واضح هو فيه الوان بس مش واضح اللون نفسه مش واضح ماقدرش اقول ان الصوره غامقه لا هي مش غامقه هي فيها,"contrast, contrast, contrast"
+test,12,image_processing,0,30.0,17.764095306396484,"يعني
+هو بيقول إنها فاتحة بزيادة
+برضو هي مش فاتحة بزيادة
+بس هي إيه المشكلة فيها؟ إن الألوان
+في عليها ظل كده
+مخليها الألوان شبه بعض
+كلهم عليهم ظل gray
+فدي مشكلة contrast
+بينما هنا لا الألوان زاهية أقوى
+فدي contrast problem
+ممكن برضه من ضمن الـ enhancement techniques اللي نعملها نعمل حاجة اسمها الـ color correction
+لو أنا صورة الـ color",يعني هو بيقول انها فاتحه بزياده برضو هي مش فاتحه بزياده بس هي ايه المشكله فيها؟ ان الالوان في عليها ظل كده مخليها الالوان شبه بعض كلهم عليهم ظل gray فدي مشكله contrast بينما هنا لا الالوان زاهيه اقوي فدي contrast problem ممكن برضه من ضمن ال enhancement techniques اللي نعملها نعمل حاجه اسمها ال color correction لو انا صوره ال color,"gray, contrast, contrast, problem, enhancement, techniques, color, correction, color"
+test,13,image_processing,0,30.0,16.112192153930664,يعني قوي بس لأي سبب من الأسباب ده كان بيبقى واضح شوية زمان لما كنا بنعمل printing للصور لو حد عنده صور قديمة شوية مطبوعة من زمان هيلاقي الألوان بتاعتها اتغيرت. الصورة اصفرت كده. ما بقتش ألوانها زي أول ما اتعمل لها printing. فممكن عن طريق حاجة اسمها الـ color correction أقدر إن أنا restore الـ colors بتاعتها أو أعمل لها correction. فيبقى in general أنا عندي الـ,يعني قوي بس لاي سبب من الاسباب ده كان بيبقي واضح شويه زمان لما كنا بنعمل printing للصور لو حد عنده صور قديمه شويه مطبوعه من زمان هيلاقي الالوان بتاعتها اتغيرت الصوره اصفرت كده ما بقتش الوانها زي اول ما اتعمل لها printing فممكن عن طريق حاجه اسمها ال color correction اقدر ان انا restore ال colors بتاعتها او اعمل لها correction فيبقي in general انا عندي ال,"printing, printing, color, correction, restore, colors, correction, general"
+test,14,image_processing,0,30.0,16.143022537231445,اللي أنا ممكن أعمله في أي صورة إن أنا ألعب في ال brightness أحسن ال brightness أزودها أو أقللها أغير في ال contrast أعمل contrast stretching أو squeeze ال contrast ممكن إن أنا أغير في ال gamma بتاع الصورة أو إن أنا أغير في ال histogram ألعب في ال histogram بتاع الصورة فدي كده ال processes ال general اللي أنا ممكن ألاقيها في ال enhancement. طيب بالنسبة لل restoration بقى ال restoration,اللي انا ممكن اعمله في اي صوره ان انا العب في ال brightness احسن ال brightness ازودها او اقللها اغير في ال contrast اعمل contrast stretching او squeeze ال contrast ممكن ان انا اغير في ال gamma بتاع الصوره او ان انا اغير في ال histogram العب في ال histogram بتاع الصوره فدي كده ال processes ال general اللي انا ممكن الاقيها في ال enhancement طيب بالنسبه لل restoration بقي ال restoration,"brightness, brightness, contrast, contrast, stretching, squeeze, contrast, gamma, histogram, histogram, processes, general, enhancement, restoration, restoration"
+test,15,image_processing,0,30.0,17.67426109313965,"احنا قلنا إنه
+هي حاجة ليها مضرة، فده example لحاجة محتاجة restoration. ده نوع من أنواع الـ noise اسمه periodic noise. هندرسه بالتفصيل ممكن بعد أسبوعين.
+الـ periodic noise
+هي wave
+عملت تداخل مع الـ wave بتاع الصورة الأصلي.
+الصورة هي نفسها signal.
+في signal تانية ليها frequency محددة عملت تداخل مع الـ signal بتاعت الصورة.
+سواءً",احنا قلنا انه هي حاجه ليها مضره، فده example لحاجه محتاجه restoration ده نوع من انواع ال noise اسمه periodic noise هندرسه بالتفصيل ممكن بعد اسبوعين ال periodic noise هي wave عملت تداخل مع ال wave بتاع الصوره الاصلي الصوره هي نفسها signal في signal تانيه ليها frequency محدده عملت تداخل مع ال signal بتاعت الصوره سواء,"example, restoration, noise, periodic, noise, periodic, noise, wave, wave, signal, signal, frequency, signal"
+test,16,image_processing,0,30.0,16.610525131225586,وإحنا بنعملها capturing أو وأنا بنقلها لو مثلاً satellite image ومبعوتة لي على network أثناء transmission يحصل التداخل ده. تمام؟ فهي ظاهرة هنا فين؟ في الخطوط اللي إحنا شايفينها دي. الخطوط الفاتحة والغامقة اللي على الصورة دي اسمها periodic noise. هي مش زي الـ noise اللي إحنا متعودين عليها اللي هو بقعة كده في الصورة لا. ده هي pattern معين signal ليها pattern معين وليها frequency.,واحنا بنعملها capturing او وانا بنقلها لو مثلا satellite image ومبعوته لي علي network اثناء transmission يحصل التداخل ده تمام؟ فهي ظاهره هنا فين؟ في الخطوط اللي احنا شايفينها دي الخطوط الفاتحه والغامقه اللي علي الصوره دي اسمها periodic noise هي مش زي ال noise اللي احنا متعودين عليها اللي هو بقعه كده في الصوره لا ده هي pattern معين signal ليها pattern معين وليها frequency,"capturing, satellite, image, network, transmission, periodic, noise, noise, pattern, signal, pattern, frequency"
+test,17,image_processing,0,30.0,17.20533561706543,"مكررة بنفس الشكل بالظبط على الصورة كلها.
+Okay؟ فدي بنسميها periodic noise. دي عشان أشيلها
+لازم أروح للsignal بتاعة الصورة، لازم الأول أعرف الfrequency بتاعتها كام
+وأروح للfrequency ده في الsignal الأصلية بتاعت الصورة وأشيلها. أشيل الfrequency ده خالص.
+وبعدين inverse الصورة فتكون اتشالت منها الnoise.
+فده restoration ليه؟ لأن أنا مش",مكرره بنفس الشكل بالظبط علي الصوره كلها okay ؟ فدي بنسميها periodic noise دي عشان اشيلها لازم اروح لل signal بتاعه الصوره، لازم الاول اعرف ال frequency بتاعتها كام واروح لل frequency ده في ال signal الاصليه بتاعت الصوره واشيلها اشيل ال frequency ده خالص وبعدين inverse الصوره فتكون اتشالت منها ال noise فده restoration ليه؟ لان انا مش,"periodic, noise, signal, frequency, frequency, signal, frequency, inverse, noise, restoration"
+test,18,image_processing,0,30.0,15.99303150177002,"والله كده كده تفاصيل بتتشال، لا تعمل مع الـ segment أشوف الـ frequencies بتاعتها، فين الـ frequency الغلط اللي فيهم، هنعرف الكلام ده نعمله ازاي، فين الـ frequency اللي هي مش طبيعية هنا، واشيلها. تمام؟
+حاجة تانية بنعمل فيها restoration motion blur.
+motion blur اللي هو بيحصل نتيجة إنه الـ object وانا بصوره اتحرك أو الـ sensor نفسه اتحرك وانا بصور الـ camera اتهزت فبتظهر.",والله كده كده تفاصيل بتتشال، لا تعمل مع ال segment اشوف ال frequencies بتاعتها، فين ال frequency الغلط اللي فيهم، هنعرف الكلام ده نعمله ازاي، فين ال frequency اللي هي مش طبيعيه هنا، واشيلها تمام؟ حاجه تانيه بنعمل فيها restoration motion blur motion blur اللي هو بيحصل نتيجه انه ال object وانا بصوره اتحرك او ال sensor نفسه اتحرك وانا بصور ال camera اتهزت فبتظهر,"segment, frequencies, frequency, frequency, restoration, motion, blur, motion, blur, object, sensor, camera"
+test,19,image_processing,0,30.0,16.000783920288086,blur فيها عدم وضوح الـ edges بتاعتها مش واضحة نتيجة الحركة. فالموشن blur من الحاجات اللي عشان نصلحها بنحتاج نعمل restoration. بنعملها filters خاصة بيها. خاصة بالحركة اللي حصلت بالظبط، يعني لازم اعرف الحركة حصلت في أنهي بلان. وبديزاين فلتر خاص للمشكلة اللي حصلت وبعمله apply على الصورة دي.,blur فيها عدم وضوح ال edges بتاعتها مش واضحه نتيجه الحركه فالموشن blur من الحاجات اللي عشان نصلحها بنحتاج نعمل restoration بنعملها filters خاصه بيها خاصه بالحركه اللي حصلت بالظبط، يعني لازم اعرف الحركه حصلت في انهي بلان وبديزاين فلتر خاص للمشكله اللي حصلت وبعمله apply علي الصوره دي,"blur, edges, blur, restoration, filters, apply"
+test,20,image_processing,0,30.0,18.62459373474121,"respiration is enhance.
+كده الفرق واضح بين respiration. في حد عنده أسئلة؟
+طيب
+ايه هي ال parameters بقى اللي أنا ممكن أغير فيها عشان enhance؟ زي ما قلنا ممكن brightness, contrast, histogram.
+طيب ال brightness وال contrast أفرّق ما بينهم ازاي؟
+هنا مثلا ال image هل هي غير ال brightness بتاعتها",respiration is enhance كده الفرق واضح بين respiration في حد عنده اسئله؟ طيب ايه هي ال parameters بقي اللي انا ممكن اغير فيها عشان enhance ؟ زي ما قلنا ممكن brightness contrast histogram طيب ال brightness وال contrast افرق ما بينهم ازاي؟ هنا مثلا ال image هل هي غير ال brightness بتاعتها,"respiration, enhance, respiration, parameters, enhance, brightness, contrast, histogram, brightness, contrast, image, brightness"
+test,21,image_processing,0,30.0,17.0478572845459,"دي for contrast
+for brightness
+دي contrast
+دي brightness
+دي brightness
+دي brightness
+دي brightness
+هنا ده point
+OK؟
+الbrightness حالياً إن الصورة كلها كل pixels بتاعتها",دي for contrast for brightness دي contrast دي brightness دي brightness دي brightness دي brightness هنا ده point ok ؟ ال brightness حاليا ان الصوره كلها كل pixels بتاعتها,"contrast, brightness, contrast, brightness, brightness, brightness, brightness, point, brightness, pixels"
+test,22,image_processing,0,30.0,17.443452835083008,الألوان بتاعتها بتفتح بنفس الدرجة أو بتغمق بنفس الدرجة. Okay؟ فهنلاقي الصورة اللي فوق دي تحس بمعالمها زي ضباب كده، شيء أبيض. ده ليه؟ لأن أنا فتحت، فتحت كل حاجة. تمام؟ اللي جنبها العكس غمقت كل الـ pixels بنفس الطريقة. إنما هنا مقدرش أقول إن في أجزاء لأن الصورة كلها بقت كلها فاتحة أو كلها غامقة. في أماكن التباين بين الألوان بقى أوضح. يعني الجزء اللي فوق ده,الالوان بتاعتها بتفتح بنفس الدرجه او بتغمق بنفس الدرجه okay ؟ فهنلاقي الصوره اللي فوق دي تحس بمعالمها زي ضباب كده، شيء ابيض ده ليه؟ لان انا فتحت، فتحت كل حاجه تمام؟ اللي جنبها العكس غمقت كل ال pixels بنفس الطريقه انما هنا مقدرش اقول ان في اجزاء لان الصوره كلها بقت كلها فاتحه او كلها غامقه في اماكن التباين بين الالوان بقي اوضح يعني الجزء اللي فوق ده,pixels
+test,23,image_processing,0,30.0,17.166017532348633,"ورى.
+لكن ده مش معناه إن الصور كلها هتبقى كده.
+مش زي الـ.
+تمام؟
+فده الـ brightness والـ contrast.
+طيب.
+ايه الـ histogram بقى؟ احنا قلنا يا brightness يا contrast يا histogram.
+طيب الـ histogram هو ايه؟ الـ histogram هو
+طريقة represent ليها الـ distribution بتاع الـ colors اللي جوه الـ image بطريقة visual. برسم graph بيوضح لي الـ distribution بتاع الـ colors",وري لكن ده مش معناه ان الصور كلها هتبقي كده مش زي ال تمام؟ فده ال brightness وال contrast طيب ايه ال histogram بقي؟ احنا قلنا يا brightness يا contrast يا histogram طيب ال histogram هو ايه؟ ال histogram هو طريقه represent ليها ال distribution بتاع ال colors اللي جوه ال image بطريقه visual برسم graph بيوضح لي ال distribution بتاع ال colors,"brightness, contrast, histogram, brightness, contrast, histogram, histogram, histogram, represent, distribution, colors, image, visual, graph, distribution, colors"
+test,24,image_processing,0,30.0,18.17984962463379,histogram. فالتراك ده أكيد درس الـ histogram في الـ statistics. Okay. فهنا أنا عندي إيه؟ عندي gray levels بتاع الصورة في الـ X-axis الـ gray levels من zero لـ 255 أو أيا كان بقى الـ range بتاعي. وهنا الـ bars دي كل واحد فيها بيقول لي الـ frequency بتاعت الـ color ده في الصورة قد إيه. يعني إيه الـ frequency بتاع الـ color؟,histogram فالتراك ده اكيد درس ال histogram في ال statistics okay فهنا انا عندي ايه؟ عندي gray levels بتاع الصوره في ال x-axis ال gray levels من zero ل 255 او ايا كان بقي ال range بتاعي وهنا ال bars دي كل واحد فيها بيقول لي ال frequency بتاعت ال color ده في الصوره قد ايه يعني ايه ال frequency بتاع ال color ؟,"histogram, histogram, statistics, gray, levels, x axis, gray, levels, zero, range, bars, frequency, color, frequency, color"
+test,25,image_processing,0,30.0,17.185056686401367,في كام pixel هو ظهر كام مرة؟ ظهر في صورة كام مرة؟ يعني في كام pixel متلونة باللون ده في الصورة. فده معناه إن الألوان اللي وصلها الـ bar عالي في pixels كتير متكونة بيها. الألوان اللي قدامها zero يبقى مش موجودة في الصورة أصلاً. اللي فيها bar قليل قصير يبقى ده معناه إنه عدد الـ pixels اللي متكونة باللون ده قليلة جداً في الصورة. فده الـ distribution بتاع الألوان في الـ image.,في كام pixel هو ظهر كام مره؟ ظهر في صوره كام مره؟ يعني في كام pixel متلونه باللون ده في الصوره فده معناه ان الالوان اللي وصلها ال bar عالي في pixels كتير متكونه بيها الالوان اللي قدامها zero يبقي مش موجوده في الصوره اصلا اللي فيها bar قليل قصير يبقي ده معناه انه عدد ال pixels اللي متكونه باللون ده قليله جدا في الصوره فده ال distribution بتاع الالوان في ال image,"pixel, pixel, bar, pixels, zero, bar, pixels, distribution, image"
+test,26,image_processing,0,30.0,17.381088256835938,"بتاعتي. تمام؟
+اللي هو الصورة بتاعتي grayscale، تمام؟ السنة اللي مشكل كل واحدة فيها intensities فهيبقى ال histogram حاجة بالشكل ده. اللي هو بيوريني shades of gray متوزعة ازاي في الصورة بتاعتي. أنتي shades اللي غالبة، أنتي shades اللي باينة قليل وهكذا. يعني represented قليل وهكذا.
+فدي كده الكلام ده اللي هن enhance فيه.
+طيب لما أجي enhance ح enhance",بتاعتي تمام؟ اللي هو الصوره بتاعتي grayscale ، تمام؟ السنه اللي مشكل كل واحده فيها intensities فهيبقي ال histogram حاجه بالشكل ده اللي هو بيوريني shades of gray متوزعه ازاي في الصوره بتاعتي انتي shades اللي غالبه، انتي shades اللي باينه قليل وهكذا يعني represented قليل وهكذا فدي كده الكلام ده اللي هن enhance فيه طيب لما اجي enhance ح enhance,"grayscale, intensities, histogram, shades, gray, shades, shades, represented, enhance, enhance, enhance"
+test,27,image_processing,0,30.0,18.28122329711914,"في عندي 2 domains أقدر enhance فيهم
+الenhance ده هenhance إيه؟
+دي ال parameters اللي هي contrast histogram
+هenhance فين بقى؟ هي دي الحاجة اللي انا هشتغل فيها، هشتغل فيها في أنهي domain؟
+فأنا عندي 2 domains ممكن enhance فيهم بصورة يا إما ال special domain يا إما ال transfer domain
+يعني إيه special domain؟ ال special domain اللي هو ال array نفسها بتاعة الصورة.",في عندي 2 domains اقدر enhance فيهم ال enhance ده ه enhance ايه؟ دي ال parameters اللي هي contrast histogram ه enhance فين بقي؟ هي دي الحاجه اللي انا هشتغل فيها، هشتغل فيها في انهي domain ؟ فانا عندي 2 domains ممكن enhance فيهم بصوره يا اما ال special domain يا اما ال transfer domain يعني ايه special domain ؟ ال special domain اللي هو ال array نفسها بتاعه الصوره,"domains, enhance, enhance, enhance, parameters, contrast, histogram, enhance, domain, domains, enhance, special, domain, transfer, domain, special, domain, special, domain, array"
+test,28,image_processing,0,30.0,18.23244857788086,"اللي انا حطيت فيها الألوان
+
+احنا قلنا الـ X والـ Y دي coordinates بتاعت الصورة بتاعت الـ pixel وبالتالي هي مكانها جوه الـ grid. عشان كده ده اسمه spatial domain، حاجة ليها علاقة بالمكان، space. Okay?
+ففي الـ spatial domain الـ processing بيحصل إزاي؟ الـ signal بتاعتي هي f of X and Y، X and Y دول الـ coordinates بتاعت الـ pixel.",اللي انا حطيت فيها الالوان احنا قلنا ال x وال y دي coordinates بتاعت الصوره بتاعت ال pixel وبالتالي هي مكانها جوه ال grid عشان كده ده اسمه spatial domain ، حاجه ليها علاقه بالمكان، space okay ففي ال spatial domain ال processing بيحصل ازاي؟ ال signal بتاعتي هي f of x and y ، x and y دول ال coordinates بتاعت ال pixel,"coordinates, pixel, grid, spatial, domain, space, spatial, domain, processing, signal, coordinates, pixel"
+test,29,image_processing,0,30.0,18.423185348510742,"والبكسل بتاع X هو X
+فدي special representation of the same
+هأ apply some operation T
+ال operation T دي هتبقى applied على F of X and Y
+ال result بتاعت T هتبقى G of X and Y اللي هي برضه special image عادي
+اللي هي T capital of F of X and Y
+فده كده special volume فأنا
+كل ما دي اتغيرت كل ما عملت",والبكسل بتاع x هو x فدي special representation of the same ها apply some operation t ال operation t دي هتبقي applied علي f of x and y ال result بتاعت t هتبقي g of x and y اللي هي برضه special image عادي اللي هي t capital of f of x and y فده كده special volume فانا كل ما دي اتغيرت كل ما عملت,"special, representation, same, apply, operation, operation, applied, result, special, image, capital, special, volume"
