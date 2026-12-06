@@ -72,18 +72,13 @@ End-to-end Automatic Speech Recognition (ASR) pipeline for Egyptian Arabic unive
    python app.py
    ```
 
-## Docker Submission (Self-Contained, Zero Runtime Downloads)
-
-The `Dockerfile` bundles all Python/system dependencies (`torch`, `transformers`, `peft`, `gradio`, `ffmpeg`, `libsndfile1`), pre-caches `openai/whisper-small`, copies the fine-tuned LoRA adapter (`outputs/models/whisper-small-egyptian-lectures/`), evaluation reports/plots, and sample lecture clips (`samples/`), and runs `pytest` during the build.
-
 ### Build & Run Locally
 ```bash
 docker build -t dsai456-egyptian-lecture-asr:latest .
 docker run --rm -p 7860:7860 dsai456-egyptian-lecture-asr:latest
 ```
 Then open `http://localhost:7860` in your browser (or use `docker compose up`).
-
-### Share with Instructor / Doctor
+----------------------------------------------------------------------------------------
 Option A — **Push to Docker Hub** (so the doctor pulls one pre-built image):
 ```bash
 docker tag dsai456-egyptian-lecture-asr:latest <your-dockerhub-user>/dsai456-egyptian-lecture-asr:latest
