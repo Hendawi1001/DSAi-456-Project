@@ -108,7 +108,7 @@ def filter_existing_segments(segments: List[Dict[str, Any]], query: str) -> str:
     return render_searchable_html(segments or [], query)
 
 
-def load_eval_summary() -> Tuple[str, Optional[pd.DataFrame], Optional[str], Optional[str]]:
+def load_eval_summary() -> Tuple[str, Optional[pd.DataFrame], Optional[str], Optional[str], Optional[str]]:
     eval_dir = resolve_path(CFG["evaluation"]["results_dir"])
     fig_dir = resolve_path(CFG["evaluation"]["figures_dir"])
 
@@ -120,7 +120,8 @@ def load_eval_summary() -> Tuple[str, Optional[pd.DataFrame], Optional[str], Opt
 
     comp_fig = str(fig_dir / "model_comparison.png") if (fig_dir / "model_comparison.png").exists() else None
     err_fig = str(fig_dir / "error_breakdown.png") if (fig_dir / "error_breakdown.png").exists() else None
-    return md_text, ex_df, comp_fig, err_fig
+    train_fig = str(fig_dir / "training_curves.png") if (fig_dir / "training_curves.png").exists() else None
+    return md_text, ex_df, comp_fig, err_fig, train_fig
 
 
 def build_demo() -> gr.Blocks:
@@ -193,15 +194,16 @@ def build_demo() -> gr.Blocks:
             with gr.Row():
                 comp_img = gr.Image(label="Model Comparison")
                 err_img = gr.Image(label="Error Breakdown")
+            train_img = gr.Image(label="Fine-Tuning Training Curves")
             examples_table = gr.Dataframe(label="Sample Test Predictions & WER")
 
             refresh_btn.click(
                 fn=load_eval_summary,
-                outputs=[eval_md, examples_table, comp_img, err_img],
+                outputs=[eval_md, examples_table, comp_img, err_img, train_img],
             )
             demo.load(
                 fn=load_eval_summary,
-                outputs=[eval_md, examples_table, comp_img, err_img],
+                outputs=[eval_md, examples_table, comp_img, err_img, train_img],
             )
 
     return demo

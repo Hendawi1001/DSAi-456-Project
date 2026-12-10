@@ -22,7 +22,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # Install Python dependencies first for better Docker layer caching
 COPY requirements.txt .
 RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir "torch>=2.5.0" --index-url "${TORCH_INDEX_URL}" && \
+    pip install --no-cache-dir "torch==2.15.0" --index-url "${TORCH_INDEX_URL}" && \
     pip install --no-cache-dir -r requirements.txt
 
 # Pre-cache openai/whisper-small inside the image so the reviewer needs zero downloads at runtime
@@ -36,6 +36,9 @@ COPY . .
 EXPOSE 7860
 
 # Verify unit tests inside the built image
-RUN pytest tests/test_project.py -v
+RUN python -m pytest tests/test_project.py -v
 
-CMD ["python", "app.py"]
+# Default command: re-run the (offline, deterministic) test-set evaluation from the
+# saved model predictions, then launch the Gradio demo. Evaluation takes seconds
+# because it scores precomputed predictions — no training or GPU required.
+CMD ["sh", "-c", "python -m src.evaluate && python app.py"]

@@ -72,26 +72,31 @@ End-to-end Automatic Speech Recognition (ASR) pipeline for Egyptian Arabic unive
    python app.py
    ```
 
-### Build & Run Locally
+### Run the Prebuilt Image (Docker Hub)
+
+The submitted image is published on Docker Hub as a **private** repository:
+
+- Repository: `<your-dockerhub-user>/dsai456-2627-asr-vocal-vectors`
+- Tag: `final`
+
 ```bash
-docker build -t dsai456-egyptian-lecture-asr:latest .
-docker run --rm -p 7860:7860 dsai456-egyptian-lecture-asr:latest
+docker pull <your-dockerhub-user>/dsai456-2627-asr-vocal-vectors:final
+docker run --rm -p 7860:7860 <your-dockerhub-user>/dsai456-2627-asr-vocal-vectors:final
 ```
-Then open `http://localhost:7860` in your browser (or use `docker compose up`).
-----------------------------------------------------------------------------------------
-Option A — **Push to Docker Hub** (so the doctor pulls one pre-built image):
+
+Then open `http://localhost:7860` in your browser.
+
+On startup the container re-runs the held-out test-set evaluation from the saved
+model predictions (offline, deterministic, a few seconds — no training, no GPU),
+then launches the Gradio demo. The **Evaluation Results & Error Analysis** tab shows
+the WER/CER comparison, technical-term recall, inference time, training curves,
+error breakdown, and sample predictions.
+
+### Build Locally (optional)
+
 ```bash
-docker tag dsai456-egyptian-lecture-asr:latest <your-dockerhub-user>/dsai456-egyptian-lecture-asr:latest
-docker push <your-dockerhub-user>/dsai456-egyptian-lecture-asr:latest
-# Doctor runs:
-docker run --rm -p 7860:7860 <your-dockerhub-user>/dsai456-egyptian-lecture-asr:latest
-```
-Option B — **Export offline `.tar` archive**:
-```bash
-docker save -o dsai456-asr-image.tar dsai456-egyptian-lecture-asr:latest
-# Doctor loads and runs:
-docker load -i dsai456-asr-image.tar
-docker run --rm -p 7860:7860 dsai456-egyptian-lecture-asr:latest
+docker build -t dsai456-2627-asr-vocal-vectors:final .
+docker run --rm -p 7860:7860 dsai456-2627-asr-vocal-vectors:final
 ```
 
 ## Documented Text Normalization Rules (`src/normalization.py`)
