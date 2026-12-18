@@ -1,0 +1,27 @@
+FROM dsai456-2627-asr-vocal-vectors:final
+
+ENV HF_HUB_OFFLINE=1 \
+    TRANSFORMERS_OFFLINE=1 \
+    HF_DATASETS_OFFLINE=1 \
+    HF_HUB_DISABLE_TELEMETRY=1 \
+    GRADIO_ANALYTICS_ENABLED=False \
+    GRADIO_TEMP_DIR=/tmp/gradio \
+    MPLCONFIGDIR=/tmp/matplotlib \
+    XDG_CACHE_HOME=/tmp/cache \
+    HOME=/tmp \
+    CUDA_VISIBLE_DEVICES="" \
+    GRADIO_SERVER_NAME=0.0.0.0 \
+    GRADIO_SERVER_PORT=7860
+
+RUN mkdir -p /data /out && \
+    chmod -R a+rX /app && \
+    chmod 777 /out
+
+COPY app.py /app/app.py
+
+USER 10001:10001
+
+EXPOSE 7860
+
+CMD ["python", "app.py"]
+

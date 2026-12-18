@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import os
+import json
+from uuid import uuid4
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -55,7 +57,7 @@ def transcribe_lecture_ui(
 
     def _run_one(tag: str) -> Dict[str, Any]:
         proc, mdl, dev = _get_model(tag)
-        return transcribe_long_audio(
+        result = transcribe_long_audio(
             audio_path,
             processor=proc,
             model=mdl,
@@ -67,6 +69,18 @@ def transcribe_lecture_ui(
             num_beams=int(model_cfg["num_beams"]),
             max_new_tokens=int(model_cfg["max_new_tokens"]),
         )
+
+        out_dir = Path("/out")
+        if out_dir.is_dir():
+            name = f"{Path(audio_path).stem}_{tag}_{uuid4().hex[:8]}"
+            (out_dir / f"{name}.json").write_text(
+                json.dumps(result, ensure_ascii=False, indent=2, default=str),
+                encoding="utf-8",
+            )
+            (out_dir / f"{name}.txt").write_text(
+                result["full_text"], encoding="utf-8"
+            )
+        return result
 
     if model_choice == "Compare Both (Baseline vs Fine-Tuned)":
         base_res = _run_one("baseline")
@@ -150,6 +164,13 @@ def build_demo() -> gr.Blocks:
                     sample_files = sorted(
                         [str(p) for p in samples_dir.glob("*.*") if p.suffix.lower() in {".wav", ".mp3", ".m4a", ".ogg"}]
                     ) if samples_dir.exists() else []
+                    data_dir = Path("/data")
+                    if data_dir.is_dir():
+                        sample_files += sorted(
+                            str(p) for p in data_dir.rglob("*")
+                            if p.is_file() and p.suffix.lower()
+                            in {".wav", ".mp3", ".m4a", ".ogg", ".flac"}
+                        )
                     if sample_files:
                         gr.Examples(
                             examples=[[p] for p in sample_files],
